@@ -32,6 +32,16 @@ Resolve conflicts (see messages in terminal), i.e. open file(s):
    call dyn_init_driver()
 >>>>>>> upstream/development
 ```
+
+View just conflicting files
+
+git diff --name-only --diff-filter=U
+
+
+You’ll see which files still have unresolved conflicts (dyn_comp.F90 in your case).
+
+
+
 git add -A
 git commit
 git push origin CAM-SIMA-dycore-update
