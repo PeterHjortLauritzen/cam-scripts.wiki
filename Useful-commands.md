@@ -16,6 +16,7 @@ bin/git-fleximod update
 
 
 git checkout CAM-SIMA-dycore-update # be on your work branch
+
 git branch backup/CAM-SIMA-dycore-update # safety snapshot
 
 git fetch upstream --prune # fetch latest from upstream
@@ -33,19 +34,15 @@ Resolve conflicts (see messages in terminal), i.e. open file(s):
 >>>>>>> upstream/development
 ```
 
-View just conflicting files
+View just conflicting files:
 
 git diff --name-only --diff-filter=U
 
 When done, mark file(s) resolved. In this example:
 
-Mark it resolved:
-
 git add src/dynamics/se/dyn_comp.F90
 
-
 You’ll see which files still have unresolved conflicts (dyn_comp.F90 in your case).
-
 
 
 git add -A
