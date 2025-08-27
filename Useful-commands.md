@@ -22,7 +22,16 @@ git fetch upstream --prune # fetch latest from upstream
 
 git merge upstream/development --allow-unrelated-histories # merge upstream "development"
 
-Resolve conflicts (see messages in terminal), then:
+Resolve conflicts (see messages in terminal), i.e. open file(s):
+```
+<<<<<<< HEAD
+   ! This is your version (from CAM-SIMA-dycore-update)
+   call my_dycore_init()
+=======
+   ! This is the upstream version (from upstream/development)
+   call dyn_init_driver()
+>>>>>>> upstream/development
+```
 git add -A
 git commit
 git push origin CAM-SIMA-dycore-update
