@@ -37,6 +37,12 @@ View just conflicting files
 
 git diff --name-only --diff-filter=U
 
+When done, mark file(s) resolved. In this example:
+
+Mark it resolved:
+
+git add src/dynamics/se/dyn_comp.F90
+
 
 You’ll see which files still have unresolved conflicts (dyn_comp.F90 in your case).
 
