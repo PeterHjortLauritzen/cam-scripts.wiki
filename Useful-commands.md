@@ -19,6 +19,8 @@ git checkout CAM-SIMA-dycore-update # be on your work branch
 
 git branch backup/CAM-SIMA-dycore-update # safety snapshot
 
+git remote add upstream https://github.com/ESCOMP/CAM-SIMA.git
+
 git fetch upstream --prune # fetch latest from upstream
 
 git merge upstream/development --allow-unrelated-histories # merge upstream "development"
