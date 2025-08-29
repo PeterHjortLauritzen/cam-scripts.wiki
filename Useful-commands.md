@@ -50,3 +50,11 @@ You’ll see which files still have unresolved conflicts (dyn_comp.F90 in your c
 git add -A
 git commit
 git push origin CAM-SIMA-dycore-update
+
+# Emacs
+
+Query replace on Mac
+
+Literal: M-% → Option–Shift–5 (or Esc, then %)
+
+Regex: C-M-% → Control–Option–Shift–5 (or Esc, then C-%)
